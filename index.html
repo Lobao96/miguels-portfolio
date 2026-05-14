@@ -1,0 +1,1714 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miguel Santos — Especialista Shopify · Otimização de Lojas Premium</title>
+  <meta name="description" content="Portefólio de Miguel Santos. Especialista em transformação de lojas Shopify, otimização de conversão e estruturação de ecommerce premium." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #fafaf8;
+      --bg-2:      #f3ede5;
+      --bg-3:      #ede4d6;
+      --bg-dark:   #15151f;
+      --text:      #111118;
+      --text-2:    #44444f;
+      --text-3:    #888896;
+      --gold:      #b8902e;
+      --gold-lt:   #d4a843;
+      --border:    rgba(0,0,0,0.09);
+      --border-lt: rgba(0,0,0,0.05);
+      --serif:     'Playfair Display', Georgia, serif;
+      --sans:      'Inter', system-ui, sans-serif;
+      --max:       1140px;
+      --r:         3px;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-weight: 400;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(250,250,248,0.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 56px; height: 66px;
+    }
+    .nav-name {
+      font-family: var(--serif);
+      font-size: 1.02rem; font-weight: 500;
+      color: var(--text); text-decoration: none;
+    }
+    .nav-links { display: flex; gap: 32px; align-items: center; }
+    .nav-links a {
+      font-size: 0.74rem; font-weight: 500;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--text-2); text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      background: var(--text); color: #fff !important;
+      padding: 10px 22px; border-radius: var(--r);
+    }
+    .nav-cta:hover { background: var(--bg-dark) !important; }
+    .lang-btn {
+      font-size: 0.68rem; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--text-3); background: none; border: 1.5px solid var(--border);
+      padding: 5px 12px; border-radius: var(--r);
+      cursor: pointer; transition: all 0.2s; font-family: var(--sans);
+    }
+    .lang-btn:hover { color: var(--text); border-color: rgba(0,0,0,0.25); }
+    .lang-btn.active { color: var(--gold); border-color: var(--gold); }
+
+    .hero {
+      padding: 168px 56px 130px;
+      max-width: var(--max); margin: 0 auto;
+    }
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 12px;
+      font-size: 0.66rem; font-weight: 600;
+      letter-spacing: 0.24em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 32px;
+    }
+    .hero-tag::before {
+      content: ''; display: block;
+      width: 30px; height: 1.5px; background: var(--gold);
+    }
+    .hero-h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.8rem, 5.2vw, 5rem);
+      font-weight: 700; line-height: 1.06;
+      color: var(--text); margin-bottom: 20px; max-width: 820px;
+    }
+    .hero-role {
+      font-size: clamp(1rem, 1.6vw, 1.18rem);
+      color: var(--text-2); margin-bottom: 32px;
+      letter-spacing: 0.005em;
+    }
+    .hero-role strong { color: var(--text); font-weight: 600; }
+    .hero-p {
+      font-size: 0.96rem; color: var(--text-2);
+      max-width: 540px; line-height: 1.88; margin-bottom: 48px;
+    }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    .hero-layout{
+      display:grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap:60px;
+      align-items:center;
+    }
+
+    .hero-video{
+  position:relative;
+  width:100%;
+  max-width:520px;
+  height:620px;
+      overflow:hidden;
+      border-radius:6px;
+      background:#111;
+      border:1px solid rgba(0,0,0,0.08);
+      box-shadow:0 30px 80px rgba(0,0,0,0.12);
+    }
+
+    .hero-video video{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  display:block;
+  image-rendering:auto;
+}
+
+    @media (max-width: 900px){
+      .hero-layout{
+        grid-template-columns:1fr;
+      }
+
+      .hero-video{
+        height:420px;
+      }
+    }
+
+    .btn {
+      display: inline-block; text-decoration: none;
+      font-size: 0.74rem; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      padding: 16px 34px; border-radius: var(--r);
+      transition: transform 0.15s, opacity 0.2s, background 0.2s, border-color 0.2s, color 0.2s;
+      cursor: pointer; border: none;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-dark    { background: var(--text); color: #fff; }
+    .btn-dark:hover { background: var(--bg-dark); }
+    .btn-outline { border: 1.5px solid rgba(0,0,0,0.18); color: var(--text-2); background: transparent; }
+    .btn-outline:hover { border-color: var(--text); color: var(--text); }
+    .btn-gold    { background: var(--gold-lt); color: #111; }
+    .btn-gold:hover { background: var(--gold); color: #fff; }
+    .btn-ghost   { border: 1.5px solid rgba(255,255,255,0.22); color: rgba(255,255,255,0.78); background: transparent; }
+    .btn-ghost:hover { border-color: rgba(255,255,255,0.6); color: #fff; }
+
+    .section { padding: 120px 56px; }
+    .section--alt  { background: var(--bg-2); }
+    .section--soft { background: var(--bg-3); }
+    .section--dark { background: var(--bg-dark); color: #ede9e2; }
+
+    .container { max-width: var(--max); margin: 0 auto; }
+
+    .s-label {
+      display: inline-flex; align-items: center; gap: 12px;
+      font-size: 0.62rem; font-weight: 600;
+      letter-spacing: 0.26em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 20px;
+    }
+    .s-label::before {
+      content: ''; display: block;
+      width: 22px; height: 1.5px; background: currentColor;
+    }
+    .section--dark .s-label { color: var(--gold-lt); }
+
+    .s-title {
+      font-family: var(--serif);
+      font-size: clamp(1.85rem, 3vw, 2.8rem);
+      font-weight: 700; line-height: 1.18;
+      color: var(--text); max-width: 680px;
+      margin-bottom: 22px;
+    }
+    .section--dark .s-title { color: #ede9e2; }
+
+    .s-lead {
+      font-size: 0.94rem; color: var(--text-2);
+      max-width: 580px; line-height: 1.88; margin-bottom: 64px;
+    }
+    .section--dark .s-lead { color: rgba(237,233,226,0.62); }
+
+    .skills-layout {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 72px; align-items: start;
+    }
+    .skills-intro p {
+      font-size: 0.94rem; color: var(--text-2);
+      line-height: 1.88; margin-bottom: 22px;
+    }
+    .skills-intro strong { color: var(--text); font-weight: 600; }
+    .skills-intro em { font-style: italic; color: var(--text); }
+    .skills-grid { display: flex; flex-wrap: wrap; gap: 9px; }
+    .skill-tag {
+      font-size: 0.71rem; font-weight: 500; letter-spacing: 0.04em;
+      padding: 8px 16px;
+      background: #fff; border: 1.5px solid var(--border);
+      border-radius: 2px; color: var(--text-2);
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .skill-tag:hover { border-color: var(--gold); color: var(--text); }
+
+    .ba-block-head {
+      display: flex; align-items: baseline; gap: 22px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .ba-block-head .ba-stage {
+      font-family: var(--serif);
+      font-size: 0.78rem; font-weight: 700;
+      letter-spacing: 0.32em; text-transform: uppercase;
+      padding: 6px 14px; border-radius: 2px;
+    }
+    .ba-stage.before { background: rgba(20,20,20,0.92); color: #fff; }
+    .ba-stage.after  { background: var(--gold); color: #fff; }
+    .ba-block-head h3 {
+      font-family: var(--serif);
+      font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+      font-weight: 700; color: var(--text);
+      line-height: 1.2;
+    }
+    .ba-block-sub {
+      font-size: 0.92rem; color: var(--text-2);
+      max-width: 580px; line-height: 1.85;
+      margin-bottom: 48px;
+    }
+
+    .ba-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .ba-cell {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      overflow: hidden;
+      transition: box-shadow 0.25s, transform 0.25s;
+    }
+    .ba-cell:hover {
+      box-shadow: 0 16px 48px rgba(0,0,0,0.08);
+      transform: translateY(-2px);
+    }
+
+    .ba-img-wrap {
+      position: relative; width: 100%;
+      height: 320px;
+      background: var(--bg-3);
+      overflow: hidden;
+    }
+    .ba-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: top center;
+      display: block;
+      background: #f5f1ea;
+      padding: 8px;
+    }
+    .ba-cell--product .ba-img-wrap { background: #130811; }
+    .ba-cell--product .ba-img-wrap img {
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .ba-meta {
+      padding: 14px 18px;
+      border-top: 1px solid var(--border-lt);
+      display: flex; align-items: center; gap: 10px;
+    }
+    .ba-meta-name {
+      font-size: 0.72rem; font-weight: 600;
+      color: var(--text); letter-spacing: 0.02em;
+    }
+
+    .hero-compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-top: 80px;
+      margin-bottom: 80px;
+    }
+    .hero-compare-cell {
+      display: flex; flex-direction: column;
+      background: var(--bg-2);
+      border: 1px solid var(--border-lt);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+    .hero-compare-cell img {
+      width: 100%;
+      height: 400px;
+      object-fit: contain;
+      object-position: top center;
+      background: #f5f1ea;
+      padding: 10px;
+      display: block;
+    }
+    .hero-compare-caption {
+      padding: 20px 24px;
+      border-top: 1px solid var(--border-lt);
+    }
+    .hero-compare-caption h4 {
+      font-family: var(--sans);
+      font-size: 0.64rem; font-weight: 700;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      margin: 0 0 6px;
+    }
+    .hero-compare-caption h4.label-before { color: var(--text-3); }
+    .hero-compare-caption h4.label-after  { color: var(--gold); }
+    .hero-compare-caption p {
+      font-size: 0.84rem; color: var(--text-2);
+      line-height: 1.45; margin: 0;
+    }
+
+    .proof-label {
+      display: inline-flex; align-items: center; gap: 12px;
+      font-size: 0.62rem; font-weight: 700;
+      letter-spacing: 0.26em; text-transform: uppercase;
+      margin-bottom: 18px; margin-top: 0;
+    }
+    .proof-label::before {
+      content: ''; display: block;
+      width: 22px; height: 1.5px; background: currentColor;
+    }
+    .proof-label.before { color: rgba(20,20,20,0.45); }
+    .proof-label.after  { color: var(--gold); }
+
+    .ba-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 80px;
+    }
+    .ba-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 80px;
+    }
+
+    .reinforce-wrap { margin-top: 80px; }
+    .reinforce-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-bottom: 56px;
+    }
+    .reinforce-grid .ba-img-wrap { height: 400px; }
+    .reinforce-text {
+      font-family: var(--serif);
+      font-size: clamp(1.4rem, 2.4vw, 2rem);
+      font-weight: 400;
+      font-style: italic;
+      text-align: center;
+      color: var(--text);
+      line-height: 1.5;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 52px 32px;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .reinforce-text em { color: var(--gold); font-style: normal; font-weight: 600; }
+
+    .work-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 1px; background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .work-card {
+      padding: 38px 32px;
+      background: rgba(255,255,255,0.025);
+      transition: background 0.25s;
+    }
+    .work-card:hover { background: rgba(255,255,255,0.07); }
+    .work-n {
+      font-family: var(--serif);
+      font-size: 1.85rem; font-weight: 700;
+      color: rgba(212,168,67,0.3);
+      display: block; margin-bottom: 16px; line-height: 1;
+    }
+    .work-title { font-size: 0.86rem; font-weight: 600; color: #ede9e2; margin-bottom: 10px; }
+    .work-desc  { font-size: 0.79rem; color: rgba(237,233,226,0.55); line-height: 1.75; }
+
+    .how-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 26px; margin-top: 8px;
+    }
+    .how-card {
+      padding: 42px 36px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      transition: box-shadow 0.25s, transform 0.2s;
+      position: relative;
+    }
+    .how-card:hover {
+      box-shadow: 0 14px 42px rgba(0,0,0,0.08);
+      transform: translateY(-2px);
+    }
+    .how-num {
+      font-family: var(--serif);
+      font-size: 0.76rem; font-weight: 700;
+      letter-spacing: 0.32em; color: var(--gold);
+      margin-bottom: 22px; display: block;
+    }
+    .how-title {
+      font-family: var(--serif);
+      font-size: 1.22rem; font-weight: 700;
+      color: var(--text); margin-bottom: 14px; line-height: 1.3;
+    }
+    .how-desc { font-size: 0.84rem; color: var(--text-2); line-height: 1.78; }
+
+    .how-note {
+      margin-top: 50px;
+      padding: 32px 36px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 2px;
+    }
+    .how-note p {
+      font-size: 0.88rem; color: var(--text-2);
+      line-height: 1.85;
+    }
+    .how-note p + p { margin-top: 12px; }
+    .how-note strong { color: var(--text); font-weight: 600; }
+
+    .results-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      border: 1px solid var(--border);
+    }
+    .result-card {
+      padding: 44px 38px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: #fff; transition: background 0.2s;
+    }
+    .result-card:hover { background: var(--bg); }
+    .result-card:nth-child(3n) { border-right: none; }
+    .result-icon { font-size: 1.4rem; margin-bottom: 16px; display: block; }
+    .result-title { font-size: 0.88rem; font-weight: 600; color: var(--text); margin-bottom: 10px; }
+    .result-desc  { font-size: 0.8rem; color: var(--text-2); line-height: 1.74; }
+
+    .demo-card {
+      max-width: 820px; margin: 0 auto;
+      padding: 64px 56px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      text-align: center;
+      box-shadow: 0 18px 56px rgba(0,0,0,0.07);
+    }
+    .demo-card h3 {
+      font-family: var(--serif);
+      font-size: clamp(1.5rem, 2.4vw, 2.1rem);
+      font-weight: 700; line-height: 1.25;
+      margin-bottom: 18px;
+    }
+    .demo-card p {
+      font-size: 0.92rem; color: var(--text-2);
+      max-width: 540px; margin: 0 auto 36px;
+      line-height: 1.85;
+    }
+
+    .contact-layout {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 56px; align-items: start; margin-top: 8px;
+    }
+    .contact-list { display: flex; flex-direction: column; gap: 14px; }
+    .contact-item {
+      display: flex; align-items: center; gap: 18px;
+      padding: 22px 26px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 3px;
+      text-decoration: none;
+      transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    }
+    .contact-item:hover {
+      background: rgba(255,255,255,0.07);
+      border-color: rgba(212,168,67,0.4);
+      transform: translateY(-1px);
+    }
+    .contact-icon {
+      width: 40px; height: 40px; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: rgba(212,168,67,0.15);
+      border-radius: 50%;
+      font-size: 1rem;
+    }
+    .contact-meta { flex: 1; min-width: 0; }
+    .contact-label {
+      font-size: 0.62rem; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--gold-lt); display: block; margin-bottom: 4px;
+    }
+    .contact-value {
+      font-size: 0.92rem; color: #ede9e2;
+      word-break: break-word;
+    }
+
+    .contact-info h3 {
+      font-family: var(--serif);
+      font-size: 1.4rem; font-weight: 700;
+      color: #ede9e2; margin-bottom: 14px; line-height: 1.3;
+    }
+    .contact-info p {
+      font-size: 0.88rem; color: rgba(237,233,226,0.62);
+      line-height: 1.85; margin-bottom: 18px;
+    }
+    .contact-tags {
+      display: flex; flex-wrap: wrap; gap: 8px;
+      margin-top: 22px;
+    }
+    .contact-tag {
+      font-size: 0.66rem; font-weight: 500;
+      letter-spacing: 0.06em;
+      padding: 6px 13px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 2px;
+      color: rgba(237,233,226,0.7);
+    }
+    .contact-availability {
+      display: inline-flex; align-items: center; gap: 9px;
+      font-size: 0.72rem; color: var(--gold-lt);
+      margin-top: 26px; font-weight: 500;
+      letter-spacing: 0.04em;
+    }
+    .pulse {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: #6ed18a;
+      box-shadow: 0 0 0 0 rgba(110,209,138,0.6);
+      animation: pulse 2s infinite;
+      flex-shrink: 0;
+    }
+    @keyframes pulse {
+      0%   { box-shadow: 0 0 0 0 rgba(110,209,138,0.55); }
+      70%  { box-shadow: 0 0 0 12px rgba(110,209,138,0); }
+      100% { box-shadow: 0 0 0 0 rgba(110,209,138,0); }
+    }
+
+    .pricing-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 24px; margin-top: 8px;
+    }
+    .price-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 44px 36px 38px;
+      display: flex; flex-direction: column;
+      transition: box-shadow 0.25s, transform 0.2s, border-color 0.2s;
+      position: relative;
+    }
+    .price-card:hover {
+      box-shadow: 0 18px 50px rgba(0,0,0,0.09);
+      transform: translateY(-2px);
+    }
+    .price-card.featured {
+      border: 1.5px solid var(--gold);
+      background: linear-gradient(180deg, #fff 0%, #fefaf2 100%);
+    }
+    .price-card.featured::before {
+      content: 'Mais procurado';
+      position: absolute; top: -12px; left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold); color: #fff;
+      font-size: 0.62rem; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      padding: 5px 14px; border-radius: 2px;
+    }
+    .price-tier {
+      font-family: var(--serif);
+      font-size: 0.74rem; font-weight: 700;
+      letter-spacing: 0.28em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 16px;
+    }
+    .price-title {
+      font-family: var(--serif);
+      font-size: 1.5rem; font-weight: 700;
+      color: var(--text); line-height: 1.2;
+      margin-bottom: 12px;
+    }
+    .price-sub {
+      font-size: 0.84rem; color: var(--text-2);
+      line-height: 1.7; margin-bottom: 26px;
+      min-height: 58px;
+    }
+    .price-amount {
+      display: flex; align-items: baseline; gap: 6px;
+      margin-bottom: 8px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border-lt);
+    }
+    .price-from {
+      font-size: 0.72rem; color: var(--text-3);
+      text-transform: uppercase; letter-spacing: 0.14em;
+      font-weight: 500;
+    }
+    .price-value {
+      font-family: var(--serif);
+      font-size: 2.3rem; font-weight: 700;
+      color: var(--text); line-height: 1;
+    }
+    .price-period {
+      font-size: 0.84rem; color: var(--text-2);
+      font-weight: 500;
+    }
+    .price-list {
+      list-style: none;
+      margin: 24px 0 26px;
+      padding: 0;
+      display: flex; flex-direction: column;
+      gap: 10px;
+    }
+    .price-list li {
+      font-size: 0.82rem; color: var(--text-2);
+      line-height: 1.6;
+      padding-left: 22px; position: relative;
+    }
+    .price-list li::before {
+      content: '✓'; color: var(--gold);
+      position: absolute; left: 0; top: 0;
+      font-weight: 700; font-size: 0.86rem;
+    }
+    .price-note {
+      font-size: 0.74rem; color: var(--text-3);
+      font-style: italic; line-height: 1.65;
+      padding: 14px 16px; margin: 12px 0 24px;
+      background: var(--bg-2);
+      border-radius: 2px;
+    }
+    .price-cta {
+      margin-top: auto;
+      display: block; width: 100%;
+      text-align: center;
+      padding: 14px 24px;
+      font-size: 0.74rem; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      text-decoration: none;
+      border-radius: var(--r);
+      transition: background 0.2s, color 0.2s, transform 0.15s;
+    }
+    .price-cta-dark { background: var(--text); color: #fff; }
+    .price-cta-dark:hover { background: var(--bg-dark); transform: translateY(-1px); }
+    .price-cta-outline { border: 1.5px solid var(--text); color: var(--text); background: transparent; }
+    .price-cta-outline:hover { background: var(--text); color: #fff; transform: translateY(-1px); }
+    .price-cta-gold { background: var(--gold); color: #fff; }
+    .price-cta-gold:hover { background: var(--gold-lt); color: #111; transform: translateY(-1px); }
+
+    .pricing-tail {
+      max-width: 720px; margin: 56px auto 0;
+      text-align: center;
+      padding: 28px 32px;
+      background: rgba(184,144,46,0.05);
+      border: 1px solid rgba(184,144,46,0.2);
+      border-radius: 3px;
+    }
+    .pricing-tail p {
+      font-size: 0.86rem; color: var(--text-2);
+      line-height: 1.78;
+    }
+    .pricing-tail strong { color: var(--text); font-weight: 600; }
+
+    .steps-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 0; margin-top: 8px;
+      border: 1px solid var(--border);
+    }
+    .step-card {
+      padding: 36px 28px;
+      border-right: 1px solid var(--border);
+      background: #fff;
+      transition: background 0.25s;
+    }
+    .step-card:last-child { border-right: none; }
+    .step-card:hover { background: var(--bg); }
+    .step-num {
+      font-family: var(--serif);
+      font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 0.32em; color: var(--gold);
+      display: block; margin-bottom: 16px;
+    }
+    .step-title {
+      font-family: var(--serif);
+      font-size: 1.15rem; font-weight: 700;
+      color: var(--text); margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .step-desc { font-size: 0.82rem; color: var(--text-2); line-height: 1.7; }
+
+    .faq-list {
+      max-width: 820px; margin: 8px auto 0;
+      display: flex; flex-direction: column;
+      gap: 0;
+      border-top: 1px solid var(--border);
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-item > summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 26px 4px;
+      display: flex; align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      font-family: var(--serif);
+      font-size: 1.05rem; font-weight: 700;
+      color: var(--text); line-height: 1.35;
+      transition: color 0.2s;
+    }
+    .faq-item > summary::-webkit-details-marker { display: none; }
+    .faq-item > summary:hover { color: var(--gold); }
+    .faq-item > summary::after {
+      content: '+';
+      font-family: var(--serif);
+      font-size: 1.5rem; font-weight: 400;
+      color: var(--gold); line-height: 1;
+      transition: transform 0.25s;
+      flex-shrink: 0;
+    }
+    .faq-item[open] > summary::after { transform: rotate(45deg); }
+    .faq-a {
+      font-size: 0.88rem; color: var(--text-2);
+      line-height: 1.78;
+      padding: 0 4px 28px;
+      max-width: 720px;
+    }
+
+    .closing {
+      padding: 144px 56px; text-align: center;
+      background: var(--bg-dark); color: #fff;
+      position: relative; overflow: hidden;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+    .closing::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 55% 50% at 50% 50%, rgba(184,144,46,0.13) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .closing-eyebrow {
+      display: inline-block;
+      font-size: 0.62rem; font-weight: 600;
+      letter-spacing: 0.26em; text-transform: uppercase;
+      color: var(--gold-lt); margin-bottom: 26px;
+      position: relative;
+    }
+    .closing-h {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 4.2vw, 3.6rem);
+      font-weight: 700; line-height: 1.18;
+      max-width: 720px; margin: 0 auto 24px;
+      position: relative;
+    }
+    .closing-h em { font-style: italic; color: var(--gold-lt); }
+    .closing-sub {
+      font-size: 0.88rem; color: rgba(255,255,255,0.5);
+      margin-bottom: 52px; position: relative;
+      letter-spacing: 0.02em;
+    }
+    .closing-actions {
+      display: flex; gap: 14px;
+      justify-content: center; flex-wrap: wrap;
+      position: relative;
+    }
+
+    footer {
+      padding: 32px 56px; background: #0c0c18;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 14px;
+    }
+    footer p { font-size: 0.68rem; color: rgba(255,255,255,0.22); letter-spacing: 0.06em; }
+    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-links a {
+      font-size: 0.68rem; color: rgba(255,255,255,0.32);
+      text-decoration: none; letter-spacing: 0.08em;
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--gold-lt); }
+
+    @media (max-width: 960px) {
+      .skills-layout  { grid-template-columns: 1fr; gap: 44px; }
+      .how-grid       { grid-template-columns: 1fr; }
+      .work-grid      { grid-template-columns: repeat(2, 1fr); }
+      .results-grid   { grid-template-columns: repeat(2, 1fr); }
+      .contact-layout { grid-template-columns: 1fr; gap: 40px; }
+      .pricing-grid   { grid-template-columns: 1fr; gap: 32px; }
+      .price-card.featured { margin-top: 18px; }
+      .steps-grid     { grid-template-columns: repeat(2, 1fr); }
+      .step-card:nth-child(2) { border-right: none; }
+      .step-card:nth-child(1), .step-card:nth-child(2) { border-bottom: 1px solid var(--border); }
+    }
+    @media (max-width: 768px) {
+      nav { padding: 0 22px; }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .hero    { padding: 116px 24px 88px; }
+      .section { padding: 80px 24px; }
+      .ba-grid { grid-template-columns: 1fr; gap: 16px; }
+      .ba-img-wrap { height: 320px; }
+      .hero-compare { grid-template-columns: 1fr; gap: 4px; margin-top: 48px; margin-bottom: 48px; }
+      .hero-compare-cell img { height: 340px; }
+      .hero-compare-caption { padding: 16px 18px; }
+      .reinforce-grid { grid-template-columns: 1fr; gap: 4px; }
+      .reinforce-grid .ba-img-wrap { height: 240px; }
+      .reinforce-wrap { margin-top: 48px; }
+      .reinforce-text { font-size: 1.15rem; padding: 36px 20px; }
+      .ba-grid-2 { grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 48px; }
+      .ba-grid-3 { grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 48px; }
+      .work-grid    { grid-template-columns: 1fr; }
+      .results-grid { grid-template-columns: 1fr 1fr; }
+      .demo-card    { padding: 44px 28px; }
+      .demo-card .btn { width: 100%; text-align: center; }
+      .closing      { padding: 96px 24px; }
+      .closing-actions { flex-direction: column; align-items: stretch; max-width: 320px; margin: 0 auto; }
+      .closing-actions .btn { width: 100%; text-align: center; }
+      .how-card { padding: 32px 26px; }
+      .how-note { padding: 26px 22px; }
+      footer { flex-direction: column; align-items: flex-start; padding: 28px 24px; }
+    }
+    @media (max-width: 480px) {
+      .results-grid { grid-template-columns: 1fr; }
+      .result-card:nth-child(3n) { border-right: none; }
+      .hero-actions { flex-direction: column; }
+      .hero-actions .btn { width: 100%; text-align: center; }
+      .steps-grid { grid-template-columns: 1fr; }
+      .step-card { border-right: none; border-bottom: 1px solid var(--border); }
+      .step-card:last-child { border-bottom: none; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-name">Miguel Santos</a>
+  <div class="nav-links">
+    <a href="#case-study">Case Study</a>
+    <a href="#como-trabalho" data-i18n="nav.work">Como Trabalho</a>
+    <a href="#investimento" data-i18n="nav.investment">Investimento</a>
+    <button class="lang-btn" id="lang-toggle" onclick="toggleLang()" title="Switch language">EN</button>
+    <a href="#contacto" class="nav-cta" data-i18n="nav.contact">Contacto</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-layout">
+    <div>
+      <span class="hero-tag">Portefólio · Ecommerce</span>
+      <h1 class="hero-h1">Miguel Santos</h1>
+      <p class="hero-role">
+        <strong>Reestruturação de Lojas Shopify</strong> para vender mais.
+      </p>
+      <p class="hero-p">
+        Estratégia, UX e conversão para lojas Shopify.
+        Transformo lojas comuns em experiências premium
+        que justificam preço alto e convertem melhor.
+      </p>
+      <div class="hero-actions">
+        <a href="#case-study" class="btn btn-dark">Ver Case Study</a>
+        <a href="#contacto" class="btn btn-outline">Iniciar Projeto</a>
+      </div>
+    </div>
+
+    <div class="hero-video">
+      <video autoplay muted loop playsinline preload="auto" poster="after/after-home-new.png">
+        <source src="video/prive-old-vs-new.mp4" type="video/mp4" />
+      </video>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="skills">
+  <div class="container">
+    <span class="s-label">Sobre &amp; Competências</span>
+    <h2 class="s-title">Não faço páginas bonitas.<br />Estruturo lojas para vender melhor.</h2>
+    <div class="skills-layout">
+      <div class="skills-intro">
+        <p>
+          Trabalho no cruzamento entre <strong>estratégia de ecommerce, design de conversão e operações Shopify</strong>. Cada decisão tem um único objetivo: melhorar a performance real da loja.
+        </p>
+        <p>
+          <em>Utilizo fluxos de trabalho assistidos por IA para acelerar execução, testes, otimização e implementação técnica</em> — mantendo sempre controlo estratégico e direção criativa em cada fase do projeto.
+        </p>
+        <p>
+          O que trago a uma equipa ou a um cliente: visão estratégica, execução premium e capacidade de gerir a loja com autonomia no dia a dia, sem dependência constante de agências externas.
+        </p>
+      </div>
+      <div>
+        <div class="skills-grid">
+          <span class="skill-tag">Shopify Optimization</span>
+          <span class="skill-tag">Premium Store Design</span>
+          <span class="skill-tag">Store Structure</span>
+          <span class="skill-tag">Product Page Optimization</span>
+          <span class="skill-tag">Conversion Strategy</span>
+          <span class="skill-tag">Visual Merchandising</span>
+          <span class="skill-tag">UX Optimization</span>
+          <span class="skill-tag">Mobile-first Experience</span>
+          <span class="skill-tag">Ecommerce Operations</span>
+          <span class="skill-tag">Monthly Store Management</span>
+          <span class="skill-tag">AI-assisted Workflow</span>
+          <span class="skill-tag">Pricing &amp; Promotions</span>
+          <span class="skill-tag">Compare-at Price Setup</span>
+          <span class="skill-tag">Brand Positioning</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="case-study">
+  <div class="container">
+    <span class="s-label">01 — Case Study · PRIVÊSHOP69</span>
+    <h2 class="s-title">A transformação completa<br />da loja, em duas fases.</h2>
+    <p class="s-lead">
+      Uma loja portuguesa num tema Shopify genérico, transformada numa experiência premium com identidade própria, navegação intuitiva e estrutura preparada para conversão.
+    </p>
+
+    <div class="hero-compare">
+      <div class="hero-compare-cell">
+        <img src="images/before/before-catalog.png" alt="Catálogo antigo — produtos desorganizados" loading="lazy" />
+        <div class="hero-compare-caption">
+          <h4 class="label-before">Antes</h4>
+          <p>Catálogo antigo — produtos desorganizados, sem identidade visual</p>
+        </div>
+      </div>
+      <div class="hero-compare-cell">
+        <img src="images/after/after-catalog-new.png" alt="Catálogo novo — experiência premium" loading="lazy" />
+        <div class="hero-compare-caption">
+          <h4 class="label-after">Depois</h4>
+          <p>Catálogo novo — experiência premium, estrutura pensada para conversão</p>
+        </div>
+      </div>
+    </div>
+
+    <span class="proof-label before">Antes — Loja Original</span>
+    <div class="ba-grid-2">
+      <div class="ba-cell">
+        <div class="ba-img-wrap"><img src="images/before/before-catalog.png" alt="Catálogo geral antigo" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">Catálogo</span></div>
+      </div>
+      <div class="ba-cell">
+        <div class="ba-img-wrap"><img src="images/before/old-products.png" alt="Grid de produtos antigo" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">Produtos</span></div>
+      </div>
+      <div class="ba-cell">
+        <div class="ba-img-wrap"><img src="images/before/old-categories.png" alt="Categorias antigas" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">Categorias</span></div>
+      </div>
+      <div class="ba-cell">
+        <div class="ba-img-wrap"><img src="images/before/old-faq.png" alt="FAQ antigo" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">FAQ</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" id="depois">
+  <div class="container">
+    <span class="proof-label after">Depois — Loja Transformada</span>
+    <div class="ba-grid-3">
+      <div class="ba-cell">
+        <div class="ba-img-wrap"><img src="images/after/after-catalog-new.png" alt="Catálogo novo premium" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">Catálogo</span></div>
+      </div>
+      <div class="ba-cell">
+        <div class="ba-img-wrap"><img src="images/after/blog.png" alt="Blog" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">Blog</span></div>
+      </div>
+      <div class="ba-cell">
+        <div class="ba-img-wrap"><img src="images/after/colecoes.png" alt="Coleções" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">Coleções</span></div>
+      </div>
+      <div class="ba-cell">
+        <div class="ba-img-wrap"><img src="images/after/contacto.png" alt="Contacto" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">Contacto</span></div>
+      </div>
+      <div class="ba-cell">
+        <div class="ba-img-wrap"><img src="images/after/kits.png" alt="Kits" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">Kits</span></div>
+      </div>
+      <div class="ba-cell">
+        <div class="ba-img-wrap"><img src="images/after/mais-desejados.png" alt="Mais desejados" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">Mais desejados</span></div>
+      </div>
+      <div class="ba-cell">
+        <div class="ba-img-wrap"><img src="images/after/produtos.png" alt="Produtos" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">Produtos</span></div>
+      </div>
+      <div class="ba-cell">
+        <div class="ba-img-wrap"><img src="images/after/after-catalog-new.png" alt="Catálogo reforço" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">Catálogo Premium</span></div>
+      </div>
+      <div class="ba-cell ba-cell--product">
+        <div class="ba-img-wrap"><img src="images/after/colecoes.png" alt="Coleções reforço" loading="lazy" /></div>
+        <div class="ba-meta"><span class="ba-meta-name">Coleções</span></div>
+      </div>
+    </div>
+
+    <div class="reinforce-wrap">
+      <div class="reinforce-grid">
+        <div class="ba-cell">
+          <div class="ba-img-wrap"><img src="images/after/after-catalog-new.png" alt="Catálogo premium — reforço" loading="lazy" /></div>
+        </div>
+        <div class="ba-cell">
+          <div class="ba-img-wrap"><img src="images/after/produtos.png" alt="Produtos premium — reforço" loading="lazy" /></div>
+        </div>
+      </div>
+      <p class="reinforce-text">
+        "Transformação completa orientada para <em>conversão</em>, experiência e performance real."
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="container">
+    <span class="s-label">02 — O Trabalho Real</span>
+    <h2 class="s-title">O que foi feito,<br />passo a passo.</h2>
+    <p class="s-lead">Cada elemento foi pensado com intenção estratégica — sem atalhos, sem improviso, sem soluções genéricas.</p>
+
+    <div class="work-grid">
+      <div class="work-card">
+        <span class="work-n">01</span>
+        <p class="work-title">Redesign Visual Premium</p>
+        <p class="work-desc">Nova identidade visual — tipografia editorial, paleta refinada, fotografia de alta qualidade. Zero aparência de Shopify padrão.</p>
+      </div>
+      <div class="work-card">
+        <span class="work-n">02</span>
+        <p class="work-title">Reestruturação da Homepage</p>
+        <p class="work-desc">Hero editorial, banners promocionais, hierarquia clara que guia o cliente naturalmente até ao checkout.</p>
+      </div>
+      <div class="work-card">
+        <span class="work-n">03</span>
+        <p class="work-title">Otimização de Coleções</p>
+        <p class="work-desc">Coleções organizadas com identidade visual própria, banners premium e texto persuasivo por categoria.</p>
+      </div>
+      <div class="work-card">
+        <span class="work-n">04</span>
+        <p class="work-title">Página de Produto Premium</p>
+        <p class="work-desc">Texto curado, imagens trabalhadas, CTAs claros, sinais de confiança e estrutura de conversão aplicada a cada produto.</p>
+      </div>
+      <div class="work-card">
+        <span class="work-n">05</span>
+        <p class="work-title">Estratégia Comercial e Conversão</p>
+        <p class="work-desc">Organização estratégica de promoções, kits, preços, urgência visual e estrutura comercial para aumentar o valor médio por compra.</p>
+      </div>
+      <div class="work-card">
+        <span class="work-n">06</span>
+        <p class="work-title">Sistema de Promoções</p>
+        <p class="work-desc">Compare-at price configurado, etiquetas de desconto automáticas e sistema de promoções coerente em toda a loja.</p>
+      </div>
+      <div class="work-card">
+        <span class="work-n">07</span>
+        <p class="work-title">Experiência Mobile</p>
+        <p class="work-desc">Mobile repensado de raiz — navegação rápida, CTAs otimizados, fluxo de compra sem fricção, gestos naturais.</p>
+      </div>
+      <div class="work-card">
+        <span class="work-n">08</span>
+        <p class="work-title">Reestruturação de Navegação</p>
+        <p class="work-desc">Menus reorganizados, verificação de idade elegante, banner promocional integrado e estrutura de página intuitiva.</p>
+      </div>
+      <div class="work-card">
+        <span class="work-n">09</span>
+        <p class="work-title">Conteúdo e Comunicação</p>
+        <p class="work-desc">Fluxo de blog, dicas e comunicação editorial com processo estruturado — gestão de conteúdo consistente e escalável.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="como-trabalho">
+  <div class="container">
+    <span class="s-label">03 — Como Eu Trabalho</span>
+    <h2 class="s-title">Três modelos de colaboração,<br />um único padrão de execução.</h2>
+    <p class="s-lead">
+      Independentemente do formato escolhido, o objetivo é sempre o mesmo: estabilidade, performance e resultados reais para o seu negócio.
+    </p>
+
+    <div class="how-grid">
+      <div class="how-card">
+        <span class="how-num">01</span>
+        <p class="how-title">Projeto Inicial</p>
+        <p class="how-desc">Transformação completa da loja — estrutura, branding, experiência premium e otimização de conversão. Entrego uma loja totalmente reconstruída e pronta a operar.</p>
+      </div>
+      <div class="how-card">
+        <span class="how-num">02</span>
+        <p class="how-title">Gestão Contínua</p>
+        <p class="how-desc">Acompanhamento mensal — novos produtos, campanhas sazonais, atualizações estratégicas, novo conteúdo e otimizações contínuas para manter a loja sempre atualizada e otimizada.</p>
+      </div>
+      <div class="how-card">
+        <span class="how-num">03</span>
+        <p class="how-title">Entrega Final</p>
+        <p class="how-desc">Caso o cliente não pretenda gestão mensal, a loja é entregue funcional, estruturada e pronta a operar. A partir desse momento, a gestão futura passa a ser do cliente.</p>
+      </div>
+    </div>
+
+    <div class="how-note">
+      <p>
+        <strong>Trabalho com transparência total.</strong> Alterações futuras fora do âmbito do projeto inicial são sempre contratadas separadamente, com proposta clara antes de qualquer execução.
+      </p>
+      <p>
+        Quando o cliente opta por gestão própria após a entrega final, não me responsabilizo por alterações, deformações, erros técnicos ou danos posteriores causados pela própria gestão do cliente ou por terceiros. Esta clareza protege ambas as partes e mantém a estrutura sempre profissional.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <span class="s-label">04 — Impacto Real</span>
+    <h2 class="s-title">Uma loja pronta<br />para escalar.</h2>
+    <p class="s-lead">Resultados concretos da transformação — sem números fabricados.</p>
+
+    <div class="results-grid">
+      <div class="result-card">
+        <span class="result-icon">📱</span>
+        <p class="result-title">Experiência Mobile Otimizada</p>
+        <p class="result-desc">Mobile completamente repensado — navegação rápida, sem fricção, preparada para converter no ecrã pequeno.</p>
+      </div>
+      <div class="result-card">
+        <span class="result-icon">🏗</span>
+        <p class="result-title">Estrutura de Catálogo Clara</p>
+        <p class="result-desc">Coleções organizadas com identidade própria, hierarquia visual definida e catálogo preparado para escalar.</p>
+      </div>
+      <div class="result-card">
+        <span class="result-icon">🎯</span>
+        <p class="result-title">Maior Perceção de Confiança</p>
+        <p class="result-desc">Marca que transmite credibilidade — design premium reduz fricção e aumenta confiança imediata na compra.</p>
+      </div>
+      <div class="result-card">
+        <span class="result-icon">✨</span>
+        <p class="result-title">Posicionamento Premium</p>
+        <p class="result-desc">Identidade diferenciada num mercado saturado — posicionamento que justifica margens mais altas e fideliza.</p>
+      </div>
+      <div class="result-card">
+        <span class="result-icon">📈</span>
+        <p class="result-title">Caminho de Conversão Otimizado</p>
+        <p class="result-desc">Jornada do cliente trabalhada do primeiro clique ao checkout — cada etapa reduz abandono e aumenta a taxa de finalização.</p>
+      </div>
+      <div class="result-card">
+        <span class="result-icon">🔁</span>
+        <p class="result-title">Operação Escalável</p>
+        <p class="result-desc">Estrutura preparada para gestão autónoma — fluxos de conteúdo, promoções e operações que não dependem de agências externas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <span class="s-label" style="text-align:center; display:flex; justify-content:center; margin-bottom:24px;">05 — Demonstração</span>
+    <div class="demo-card">
+      <h3>Veja a loja completa em funcionamento.</h3>
+      <p>
+        Uma demonstração real da experiência, navegação, estrutura premium e fluxo da loja em funcionamento.
+      </p>
+      <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+        <a href="https://www.priveshop69.com" target="_blank" rel="noopener" class="btn btn-dark">Ver Loja Online →</a>
+        <a href="#contacto" class="btn btn-outline">Iniciar Projeto</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="investimento">
+  <div class="container">
+    <span class="s-label">06 — Investimento</span>
+    <h2 class="s-title">Investimento <em>estratégico</em><br />em performance.</h2>
+    <p class="s-lead">
+      Três modelos pensados para diferentes momentos do seu negócio.<br />Sem complexidade desnecessária — tudo definido de forma clara na proposta.<br />Trabalho focado em melhorar performance, estrutura e conversão.
+    </p>
+
+    <div class="pricing-grid">
+      <div class="price-card">
+        <span class="price-tier">Diagnóstico</span>
+        <h3 class="price-title">Auditoria de Loja</h3>
+        <p class="price-sub">Análise estratégica da sua loja Shopify com identificação clara de falhas na conversão e oportunidades de melhoria.</p>
+        <div class="price-amount">
+          <span class="price-from">desde</span>
+          <span class="price-value">150€</span>
+          <span class="price-period">/ pontual</span>
+        </div>
+        <ul class="price-list">
+          <li>Análise da jornada de conversão (do produto ao checkout)</li>
+          <li>Avaliação de UX em desktop e mobile</li>
+          <li>Identificação de pontos de fricção e abandono</li>
+          <li>Revisão da estrutura de catálogo e navegação</li>
+          <li>Diagnóstico técnico essencial (checkout, performance, tracking)</li>
+          <li>Relatório detalhado com recomendações práticas</li>
+          <li>Proposta estratégica enviada por email</li>
+        </ul>
+        <a href="mailto:miguellobaos@icloud.com?subject=Auditoria%20de%20Loja%20Shopify" class="price-cta price-cta-outline">Pedir Auditoria</a>
+      </div>
+
+      <div class="price-card featured">
+        <span class="price-tier">Projeto</span>
+        <h3 class="price-title">Reestruturação Inicial</h3>
+        <p class="price-sub">Transformação completa da loja com foco em estrutura, experiência e conversão. O projeto é entregue pronto a operar, com base estratégica definida.</p>
+        <div class="price-amount">
+          <span class="price-from">desde</span>
+          <span class="price-value">700€</span>
+          <span class="price-period">/ projeto</span>
+        </div>
+        <ul class="price-list">
+          <li>Reestruturação completa da loja (homepage, coleções e produto)</li>
+          <li>Definição de estrutura visual e hierarquia de navegação</li>
+          <li>Otimização da experiência de compra (UX e mobile-first)</li>
+          <li>Implementação de princípios de conversão (CRO)</li>
+          <li>Organização estratégica de catálogo e coleções</li>
+          <li>Configuração técnica (checkout, pagamentos e tracking)</li>
+          <li>Base de SEO técnico e analytics</li>
+          <li>Entrega final estruturada e funcional</li>
+        </ul>
+        <a href="mailto:miguellobaos@icloud.com?subject=Projeto%20de%20Reestrutura%C3%A7%C3%A3o%20Shopify" class="price-cta price-cta-gold">Iniciar Projeto</a>
+      </div>
+
+      <div class="price-card">
+        <span class="price-tier">Recorrente</span>
+        <h3 class="price-title">Gestão Contínua</h3>
+        <p class="price-sub">Acompanhamento mensal com foco em otimização contínua, evolução da loja e execução baseada em dados. Intervenções definidas com base em prioridades mensais.</p>
+        <div class="price-amount">
+          <span class="price-from">desde</span>
+          <span class="price-value">250€</span>
+          <span class="price-period">/ mês</span>
+        </div>
+        <ul class="price-list">
+          <li>Otimizações contínuas de conversão</li>
+          <li>Atualizações de catálogo e coleções</li>
+          <li>Ajustes estratégicos com base em comportamento do utilizador</li>
+          <li>Implementação de melhorias recorrentes</li>
+          <li>Apoio na execução de campanhas e promoções</li>
+          <li>Relatório mensal de performance</li>
+          <li>Suporte prioritário por email</li>
+        </ul>
+        <a href="mailto:miguellobaos@icloud.com?subject=Gest%C3%A3o%20Mensal%20Shopify" class="price-cta price-cta-dark">Iniciar Gestão</a>
+      </div>
+    </div>
+
+    <div class="pricing-tail">
+      <p>
+        <strong>Cada projeto é único.</strong> Os valores acima são pontos de partida — o investimento final depende da dimensão do catálogo, integrações necessárias e nível de personalização. Cada proposta é construída individualmente, sem surpresas.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="como-funciona">
+  <div class="container">
+    <span class="s-label">— Processo</span>
+    <h2 class="s-title">Como funciona,<br />do primeiro contacto à entrega.</h2>
+    <p class="s-lead">Um processo estruturado, com comunicação clara e execução documentada. Sabe sempre em que fase está.</p>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <span class="step-num">01</span>
+        <h3 class="step-title">Diagnóstico Inicial</h3>
+        <p class="step-desc">Primeiro contacto por email para compreender o negócio, objetivos e estado atual da loja. Toda a base do projeto é definida por escrito, garantindo clareza desde o início.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">02</span>
+        <h3 class="step-title">Proposta Estratégica</h3>
+        <p class="step-desc">Em até 48 horas recebe uma proposta detalhada com âmbito, prioridades, prazos e investimento. Tudo definido de forma clara antes de qualquer execução.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">03</span>
+        <h3 class="step-title">Execução Estruturada</h3>
+        <p class="step-desc">Implementação faseada com validações ao longo do processo. A evolução da loja é acompanhada com lógica e consistência, sem necessidade de intervenção constante.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">04</span>
+        <h3 class="step-title">Entrega e Continuidade</h3>
+        <p class="step-desc">A loja é entregue funcional, estruturada e pronta a operar. Pode optar por gestão contínua ou assumir a operação com base numa estrutura já definida.</p>
+      </div>
+    </div>
+
+    <div class="how-note" style="max-width:760px; margin-top:40px;">
+      <p><strong>Nota:</strong> Toda a comunicação do projeto é feita por email para garantir registo, clareza e alinhamento em cada fase.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <span class="s-label">— Dúvidas Frequentes</span>
+    <h2 class="s-title">Perguntas que <em>recebo</em><br />com frequência.</h2>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Trabalha só com Shopify?</summary>
+        <p class="faq-a">Sim. Foco exclusivamente em Shopify — é onde tenho experiência real, casos de sucesso e domínio técnico para garantir entregas premium. Especialização gera resultado.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Quanto tempo demora um projeto de reestruturação?</summary>
+        <p class="faq-a">Normalmente entre 3 a 6 semanas, dependendo da dimensão do catálogo e do nível de personalização. O prazo exato é definido na proposta inicial, sem surpresas.</p>
+      </details>
+      <details class="faq-item">
+        <summary>E se já tenho uma loja funcional? Vale a pena?</summary>
+        <p class="faq-a">Quase sempre sim. Lojas existentes têm normalmente pontos de fuga claros na conversão, no checkout e na navegação em mobile. Uma auditoria é o ponto de partida ideal para identificar o que está a comprometer as vendas.</p>
+      </details>
+      <details class="faq-item">
+        <summary>A gestão mensal exige contrato de fidelização?</summary>
+        <p class="faq-a">Não. Funciona mês a mês — fica enquanto fizer sentido para si. A intenção é resultado, não dependência.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Trabalha com pequenas marcas ou só com lojas maiores?</summary>
+        <p class="faq-a">Trabalho com marcas que querem fazer as coisas bem — independentemente da dimensão actual. Faturação mínima não é critério; a seriedade e o potencial do projecto são.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Como começa o processo?</summary>
+        <p class="faq-a">Basta enviar uma mensagem por email. O processo começa com registo escrito, proposta formal e execução documentada.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark" id="contacto">
+  <div class="container">
+    <span class="s-label">07 — Contacto</span>
+    <h2 class="s-title">Vamos transformar<br />a sua loja.</h2>
+    <p class="s-lead">
+      Disponível para projetos novos, transformação de lojas existentes e gestão mensal contínua. Resposta habitualmente em 24 horas.
+    </p>
+
+    <div class="contact-layout">
+      <div class="contact-list">
+        <a href="mailto:miguellobaos@icloud.com" class="contact-item">
+          <div class="contact-icon">✉</div>
+          <div class="contact-meta">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">miguellobaos@icloud.com</span>
+          </div>
+        </a>
+        <a href="https://wa.me/351913825385?text=Ol%C3%A1%20Miguel%2C%20vi%20o%20seu%20portef%C3%B3lio%20e%20gostaria%20de%20falar%20sobre%20um%20projeto." target="_blank" rel="noopener" class="contact-item">
+          <div class="contact-icon">💬</div>
+          <div class="contact-meta">
+            <span class="contact-label">WhatsApp</span>
+            <span class="contact-value">+351 913 825 385</span>
+            <span style="font-size:0.72rem; color:rgba(255,255,255,0.38); margin-top:4px; display:block; line-height:1.5;">Utilizado apenas para contacto inicial. Toda a comunicação do projeto é feita por email para garantir clareza e registo.</span>
+          </div>
+        </a>
+        <a href="https://www.priveshop69.com" target="_blank" rel="noopener" class="contact-item">
+          <div class="contact-icon">🛍</div>
+          <div class="contact-meta">
+            <span class="contact-label">Loja em produção</span>
+            <span class="contact-value">priveshop69.com</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="contact-info">
+        <h3>Tipos de Projeto aceites</h3>
+        <p>
+          Trabalho com marcas que querem elevar a sua loja a um nível premium real — desde a transformação completa à gestão mensal estratégica.
+        </p>
+        <div class="contact-tags">
+          <span class="contact-tag">Shopify</span>
+          <span class="contact-tag">Ecommerce</span>
+          <span class="contact-tag">Redesign</span>
+          <span class="contact-tag">Estrutura Premium</span>
+          <span class="contact-tag">Otimização de Conversão</span>
+          <span class="contact-tag">Gestão Mensal</span>
+          <span class="contact-tag">Auditoria de Loja</span>
+        </div>
+        <div class="contact-availability">
+          <span class="pulse"></span>
+          Disponível para novos projetos
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <span class="closing-eyebrow">Final</span>
+  <h2 class="closing-h">
+    "Uma loja bonita chama atenção.<br />
+    Uma loja <em>estratégica</em> vende."
+  </h2>
+  <p class="closing-sub">Estratégia Shopify · Conversão · Reestruturação Premium</p>
+  <div class="closing-actions">
+    <a href="mailto:miguellobaos@icloud.com" class="btn btn-gold">Iniciar Projeto</a>
+    <a href="https://www.priveshop69.com" target="_blank" rel="noopener" class="btn btn-ghost">Ver Loja em Produção</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Miguel Santos · Portefólio Profissional</p>
+  <div class="footer-links">
+    <a href="https://www.priveshop69.com" target="_blank" rel="noopener">priveshop69.com</a>
+    <a href="mailto:miguellobaos@icloud.com">miguellobaos@icloud.com</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  function $(sel, ctx) { return (ctx || document).querySelector(sel); }
+  function $$(sel, ctx) { return Array.from((ctx || document).querySelectorAll(sel)); }
+
+  function sec(fragment) {
+    return $$('.s-label').find(el => el.textContent.includes(fragment))?.closest('section') || null;
+  }
+
+  function buildTable() {
+    const workSec   = sec('O Trabalho Real') || $('.section--dark');
+    const howSec    = $('#como-trabalho');
+    const resSec    = sec('Impacto Real');
+    const demoSec   = sec('Demonstração');
+    const faqSec    = sec('Dúvidas');
+    const priceSec  = $('#investimento');
+    const procSec   = $('#como-funciona');
+    const contSec   = $('#contacto');
+
+    return [
+      [document.title, 'Miguel Santos — Shopify Specialist · Premium Store Optimisation', null, 'title'],
+
+      [$('[data-i18n="nav.work"]'), 'How I Work'],
+      [$('[data-i18n="nav.investment"]'), 'Investment'],
+      [$('[data-i18n="nav.contact"]'), 'Contact'],
+
+      [$('.hero-tag'), 'Portfolio · Ecommerce'],
+      [$('.hero-role'), '<strong>Shopify Store Restructuring</strong> to sell more.', true],
+      [$('.hero-p'), 'Strategy, UX and conversion for Shopify stores. I transform ordinary stores into premium experiences that justify higher prices and convert better — through catalogue restructuring, optimised mobile experience, visual positioning and commercial strategy. Every project is executed with rigour, structured methodology and attention to detail at every stage.'],
+      [$('.hero-actions .btn-dark'), 'View Case Study'],
+      [$('.hero-actions .btn-outline'), 'Start a Project'],
+
+      [$('#skills .s-label'), 'About & Skills'],
+      [$('#skills .s-title'), "I don't build pretty pages.<br />I structure stores to sell better.", true],
+      [$('#skills .skills-intro p:nth-child(1)'), 'I work at the intersection of <strong>ecommerce strategy, conversion design and Shopify operations</strong>. Every decision has a single goal: to improve the store\'s real performance.', true],
+      [$('#skills .skills-intro p:nth-child(2)'), '<em>I use AI-assisted workflows to accelerate execution, testing, optimisation and technical implementation</em> — always maintaining strategic control and creative direction at every project stage.', true],
+      [$('#skills .skills-intro p:nth-child(3)'), 'What I bring to a team or client: strategic vision, premium execution and the ability to manage the store autonomously day-to-day, without constant dependence on external agencies.'],
+
+      [$('#case-study .s-title'), 'The complete store transformation,<br />in two phases.', true],
+      [$('#case-study .s-lead'), 'A Portuguese store on a generic Shopify theme, transformed into a premium experience with its own identity, intuitive navigation and a structure built for conversion.'],
+      [$('.hero-compare-cell:nth-child(1) .label-before'), 'Before'],
+      [$('.hero-compare-cell:nth-child(1) .hero-compare-caption p'), 'Old catalogue — disorganised products, no visual identity'],
+      [$('.hero-compare-cell:nth-child(2) .label-after'), 'After'],
+      [$('.hero-compare-cell:nth-child(2) .hero-compare-caption p'), 'New catalogue — premium experience, structure built for conversion'],
+      [$('.proof-label.before'), 'Before — Original Store'],
+      [$('.ba-grid-2 .ba-cell:nth-child(1) .ba-meta-name'), 'Catalogue'],
+      [$('.ba-grid-2 .ba-cell:nth-child(2) .ba-meta-name'), 'Products'],
+      [$('.ba-grid-2 .ba-cell:nth-child(3) .ba-meta-name'), 'Categories'],
+      [$('.ba-grid-2 .ba-cell:nth-child(4) .ba-meta-name'), 'FAQ'],
+      [$('.proof-label.after'), 'After — Transformed Store'],
+      [$('.ba-grid-3 .ba-cell:nth-child(1) .ba-meta-name'), 'Catalogue'],
+      [$('.ba-grid-3 .ba-cell:nth-child(2) .ba-meta-name'), 'Blog'],
+      [$('.ba-grid-3 .ba-cell:nth-child(3) .ba-meta-name'), 'Coleções'],
+      [$('.ba-grid-3 .ba-cell:nth-child(4) .ba-meta-name'), 'Contacto'],
+      [$('.ba-grid-3 .ba-cell:nth-child(5) .ba-meta-name'), 'Kits'],
+      [$('.ba-grid-3 .ba-cell:nth-child(6) .ba-meta-name'), 'Mais desejados'],
+      [$('.ba-grid-3 .ba-cell:nth-child(7) .ba-meta-name'), 'Produtos'],
+      [$('.ba-grid-3 .ba-cell:nth-child(8) .ba-meta-name'), 'Catálogo Premium'],
+      [$('.ba-grid-3 .ba-cell:nth-child(9) .ba-meta-name'), 'Coleções'],
+      [$('.reinforce-text'), '"Complete transformation focused on <em>conversion</em>, experience and real performance."', true],
+
+      ...(workSec ? [
+        [$('.s-label', workSec), '02 — The Real Work'],
+        [$('.s-title', workSec), 'What was done,<br />step by step.', true],
+        [$('.s-lead', workSec), 'Every element was conceived with strategic intent — no shortcuts, no improvisation, no generic solutions.'],
+        [$('.work-card:nth-child(1) .work-title', workSec), 'Premium Visual Redesign'],
+        [$('.work-card:nth-child(1) .work-desc', workSec), 'New visual identity — editorial typography, refined palette, high-quality photography. Zero generic Shopify appearance.'],
+        [$('.work-card:nth-child(2) .work-title', workSec), 'Homepage Restructuring'],
+        [$('.work-card:nth-child(2) .work-desc', workSec), 'Editorial hero, promotional banners, clear hierarchy that naturally guides the customer to checkout.'],
+        [$('.work-card:nth-child(3) .work-title', workSec), 'Collection Optimisation'],
+        [$('.work-card:nth-child(3) .work-desc', workSec), 'Collections organised with their own visual identity, premium banners and persuasive copy per category.'],
+        [$('.work-card:nth-child(4) .work-title', workSec), 'Premium Product Page'],
+        [$('.work-card:nth-child(4) .work-desc', workSec), 'Curated copy, worked images, clear CTAs, trust signals and conversion structure applied to every product.'],
+        [$('.work-card:nth-child(5) .work-title', workSec), 'Commercial Strategy & Conversion'],
+        [$('.work-card:nth-child(5) .work-desc', workSec), 'Strategic organisation of promotions, bundles, pricing, visual urgency and commercial structure to increase average order value.'],
+        [$('.work-card:nth-child(6) .work-title', workSec), 'Promotions System'],
+        [$('.work-card:nth-child(6) .work-desc', workSec), 'Compare-at price configured, automatic discount labels and a coherent promotions system throughout the store.'],
+        [$('.work-card:nth-child(7) .work-title', workSec), 'Mobile Experience'],
+        [$('.work-card:nth-child(7) .work-desc', workSec), 'Mobile redesigned from scratch — fast navigation, optimised CTAs, friction-free purchase flow, natural gestures.'],
+        [$('.work-card:nth-child(8) .work-title', workSec), 'Navigation Restructuring'],
+        [$('.work-card:nth-child(8) .work-desc', workSec), 'Reorganised menus, elegant age verification, integrated promotional banner and intuitive page structure.'],
+        [$('.work-card:nth-child(9) .work-title', workSec), 'Content & Communication'],
+        [$('.work-card:nth-child(9) .work-desc', workSec), 'Blog flow, tips and editorial communication with a structured process — consistent and scalable content management.'],
+      ] : []),
+
+      ...(howSec ? [
+        [$('.s-label', howSec), '03 — How I Work'],
+        [$('.s-title', howSec), 'Three collaboration models,<br />one single execution standard.', true],
+        [$('.s-lead', howSec), 'Regardless of the format chosen, the goal is always the same: stability, performance and real results for your business.'],
+        [$('.how-card:nth-child(1) .how-title', howSec), 'Initial Project'],
+        [$('.how-card:nth-child(1) .how-desc', howSec), 'Complete store transformation — structure, branding, premium experience and conversion optimisation. I deliver a fully rebuilt store ready to operate.'],
+        [$('.how-card:nth-child(2) .how-title', howSec), 'Ongoing Management'],
+        [$('.how-card:nth-child(2) .how-desc', howSec), 'Monthly support — new products, seasonal campaigns, strategic updates, new content and continuous optimisations to keep the store always current and performing.'],
+        [$('.how-card:nth-child(3) .how-title', howSec), 'Final Delivery'],
+        [$('.how-card:nth-child(3) .how-desc', howSec), "If the client doesn't want monthly management, the store is delivered functional, structured and ready to operate. From that point on, future management passes to the client."],
+        [$('.how-note p:nth-child(1)', howSec), '<strong>I work with full transparency.</strong> Future changes outside the scope of the initial project are always contracted separately, with a clear proposal before any execution.', true],
+        [$('.how-note p:nth-child(2)', howSec), "When the client chooses to manage the store independently after final delivery, I take no responsibility for changes, deformations, technical errors or subsequent damage caused by the client's own management or by third parties. This clarity protects both parties and keeps the structure professional at all times."],
+      ] : []),
+
+      ...(resSec ? [
+        [$('.s-label', resSec), '04 — Real Impact'],
+        [$('.s-title', resSec), 'A store ready<br />to scale.', true],
+        [$('.s-lead', resSec), 'Concrete results from the transformation — no made-up numbers.'],
+        [$('.result-card:nth-child(1) .result-title', resSec), 'Optimised Mobile Experience'],
+        [$('.result-card:nth-child(1) .result-desc', resSec), 'Mobile completely rethought — fast navigation, friction-free, built to convert on small screens.'],
+        [$('.result-card:nth-child(2) .result-title', resSec), 'Clear Catalogue Structure'],
+        [$('.result-card:nth-child(2) .result-desc', resSec), 'Collections organised with their own identity, defined visual hierarchy and catalogue ready to scale.'],
+        [$('.result-card:nth-child(3) .result-title', resSec), 'Higher Trust Perception'],
+        [$('.result-card:nth-child(3) .result-desc', resSec), 'Brand that conveys credibility — premium design reduces friction and immediately increases purchase confidence.'],
+        [$('.result-card:nth-child(4) .result-title', resSec), 'Premium Positioning'],
+        [$('.result-card:nth-child(4) .result-desc', resSec), 'Differentiated identity in a saturated market — positioning that justifies higher margins and builds loyalty.'],
+        [$('.result-card:nth-child(5) .result-title', resSec), 'Optimised Conversion Path'],
+        [$('.result-card:nth-child(5) .result-desc', resSec), 'Customer journey worked from first click to checkout — each step reduces abandonment and increases completion rate.'],
+        [$('.result-card:nth-child(6) .result-title', resSec), 'Scalable Operation'],
+        [$('.result-card:nth-child(6) .result-desc', resSec), "Structure built for autonomous management — content flows, promotions and operations that don't depend on external agencies."],
+      ] : []),
+
+      ...(demoSec ? [
+        [$('h3', demoSec), 'See the complete store in action.'],
+        [$('p', demoSec), 'A live demo is worth more than any screenshot. Visit the online store or contact me directly for a private and detailed walkthrough of every strategic decision applied.'],
+        [$('.btn-dark', demoSec), 'View Store Online →'],
+        [$('.btn-outline', demoSec), 'Private Demo'],
+      ] : []),
+
+      ...(priceSec ? [
+        [$('.s-label', priceSec), '06 — Investment'],
+        [$('.s-title', priceSec), '<em>Strategic</em> investment<br />in performance.', true],
+        [$('.s-lead', priceSec), 'Three models built for different business moments.\nNo unnecessary complexity — everything defined clearly in the proposal.\nWork focused on improving performance, structure and conversion.'],
+        [$('.price-card:nth-child(1) .price-tier', priceSec), 'Diagnosis'],
+        [$('.price-card:nth-child(1) .price-title', priceSec), 'Store Audit'],
+        [$('.price-card:nth-child(1) .price-sub', priceSec), 'Strategic analysis of your Shopify store with clear identification of conversion failures and improvement opportunities.'],
+        [$('.price-card:nth-child(1) .price-from', priceSec), 'from'],
+        [$('.price-card:nth-child(1) .price-period', priceSec), '/ one-off'],
+        [$('.price-card:nth-child(1) .price-list li:nth-child(1)', priceSec), 'Conversion journey analysis (product to checkout)'],
+        [$('.price-card:nth-child(1) .price-list li:nth-child(2)', priceSec), 'UX evaluation on desktop and mobile'],
+        [$('.price-card:nth-child(1) .price-list li:nth-child(3)', priceSec), 'Identification of friction points and drop-offs'],
+        [$('.price-card:nth-child(1) .price-list li:nth-child(4)', priceSec), 'Review of catalogue structure and navigation'],
+        [$('.price-card:nth-child(1) .price-list li:nth-child(5)', priceSec), 'Essential technical diagnosis (checkout, performance, tracking)'],
+        [$('.price-card:nth-child(1) .price-list li:nth-child(6)', priceSec), 'Detailed report with practical recommendations'],
+        [$('.price-card:nth-child(1) .price-list li:nth-child(7)', priceSec), 'Strategic proposal sent by email'],
+        [$('.price-card:nth-child(1) .price-cta', priceSec), 'Request Audit'],
+
+        [$('.price-card:nth-child(2) .price-tier', priceSec), 'Project'],
+        [$('.price-card:nth-child(2) .price-title', priceSec), 'Initial Restructuring'],
+        [$('.price-card:nth-child(2) .price-sub', priceSec), 'Complete store transformation focused on structure, experience and conversion. The project is delivered ready to operate, with a defined strategic base.'],
+        [$('.price-card:nth-child(2) .price-from', priceSec), 'from'],
+        [$('.price-card:nth-child(2) .price-period', priceSec), '/ project'],
+        [$('.price-card:nth-child(2) .price-list li:nth-child(1)', priceSec), 'Complete store restructuring (homepage, collections and product)'],
+        [$('.price-card:nth-child(2) .price-list li:nth-child(2)', priceSec), 'Definition of visual structure and navigation hierarchy'],
+        [$('.price-card:nth-child(2) .price-list li:nth-child(3)', priceSec), 'Purchase experience optimisation (UX and mobile-first)'],
+        [$('.price-card:nth-child(2) .price-list li:nth-child(4)', priceSec), 'Implementation of conversion principles (CRO)'],
+        [$('.price-card:nth-child(2) .price-list li:nth-child(5)', priceSec), 'Strategic catalogue and collection organisation'],
+        [$('.price-card:nth-child(2) .price-list li:nth-child(6)', priceSec), 'Technical setup (checkout, payments and tracking)'],
+        [$('.price-card:nth-child(2) .price-list li:nth-child(7)', priceSec), 'Technical SEO and analytics base'],
+        [$('.price-card:nth-child(2) .price-list li:nth-child(8)', priceSec), 'Final structured and functional delivery'],
+        [$('.price-card:nth-child(2) .price-cta', priceSec), 'Start Project'],
+
+        [$('.price-card:nth-child(3) .price-tier', priceSec), 'Recurring'],
+        [$('.price-card:nth-child(3) .price-title', priceSec), 'Ongoing Management'],
+        [$('.price-card:nth-child(3) .price-sub', priceSec), 'Monthly support focused on continuous optimisation, store evolution and data-driven execution. Interventions defined based on monthly priorities.'],
+        [$('.price-card:nth-child(3) .price-from', priceSec), 'from'],
+        [$('.price-card:nth-child(3) .price-period', priceSec), '/ month'],
+        [$('.price-card:nth-child(3) .price-list li:nth-child(1)', priceSec), 'Continuous conversion optimisations'],
+        [$('.price-card:nth-child(3) .price-list li:nth-child(2)', priceSec), 'Catalogue and collection updates'],
+        [$('.price-card:nth-child(3) .price-list li:nth-child(3)', priceSec), 'Strategic adjustments based on user behaviour'],
+        [$('.price-card:nth-child(3) .price-list li:nth-child(4)', priceSec), 'Implementation of recurring improvements'],
+        [$('.price-card:nth-child(3) .price-list li:nth-child(5)', priceSec), 'Support in campaign and promotions execution'],
+        [$('.price-card:nth-child(3) .price-list li:nth-child(6)', priceSec), 'Monthly performance report'],
+        [$('.price-card:nth-child(3) .price-list li:nth-child(7)', priceSec), 'Priority email support'],
+        [$('.price-card:nth-child(3) .price-cta', priceSec), 'Start Management'],
+        [$('.pricing-tail p', priceSec), '<strong>Every project is unique.</strong> The values above are starting points — the final investment depends on catalogue size, required integrations and level of customisation. Every proposal is built individually, with no surprises.', true],
+      ] : []),
+
+      ...(procSec ? [
+        [$('.s-label', procSec), '— Process'],
+        [$('.s-title', procSec), 'How it works,<br />from first contact to delivery.', true],
+        [$('.s-lead', procSec), "A structured process, with clear communication and documented execution. You always know what stage you're at."],
+        [$('.step-card:nth-child(1) .step-title', procSec), 'Initial Diagnosis'],
+        [$('.step-card:nth-child(1) .step-desc', procSec), 'First contact by email to understand the business, objectives and current state of the store. The entire project base is defined in writing, ensuring clarity from the start.'],
+        [$('.step-card:nth-child(2) .step-title', procSec), 'Strategic Proposal'],
+        [$('.step-card:nth-child(2) .step-desc', procSec), 'Within 48 hours you receive a detailed proposal with scope, priorities, timelines and investment. Everything defined clearly before any execution.'],
+        [$('.step-card:nth-child(3) .step-title', procSec), 'Structured Execution'],
+        [$('.step-card:nth-child(3) .step-desc', procSec), 'Phased implementation with validations throughout the process. The store evolves with logic and consistency, without the need for constant intervention.'],
+        [$('.step-card:nth-child(4) .step-title', procSec), 'Delivery & Continuity'],
+        [$('.step-card:nth-child(4) .step-desc', procSec), 'The store is delivered functional, structured and ready to operate. You can opt for ongoing management or take over operations based on an already-defined structure.'],
+        [$('.how-note p', procSec), '<strong>Note:</strong> All project communication is done by email to ensure a record, clarity and alignment at every stage.', true],
+      ] : []),
+
+      ...(faqSec ? [
+        [$('.s-label', faqSec), '— Frequently Asked Questions'],
+        [$('.s-title', faqSec), 'Questions I <em>receive</em><br />frequently.', true],
+        [$('.faq-item:nth-child(1) summary', faqSec), 'Do you only work with Shopify?'],
+        [$('.faq-item:nth-child(1) .faq-a', faqSec), 'Yes. I focus exclusively on Shopify — it\'s where I have real experience, success cases and technical mastery to guarantee premium deliveries. Specialisation generates results.'],
+        [$('.faq-item:nth-child(2) summary', faqSec), 'How long does a restructuring project take?'],
+        [$('.faq-item:nth-child(2) .faq-a', faqSec), 'Normally between 3 to 6 weeks, depending on catalogue size and the level of customisation. The exact timeline is defined in the initial proposal, with no surprises.'],
+        [$('.faq-item:nth-child(3) summary', faqSec), 'What if I already have a working store? Is it worth it?'],
+        [$('.faq-item:nth-child(3) .faq-a', faqSec), 'Almost always yes. Existing stores typically have clear conversion leaks in checkout, navigation and mobile. An audit is the ideal starting point to identify what\'s compromising sales.'],
+        [$('.faq-item:nth-child(4) summary', faqSec), 'Does monthly management require a commitment contract?'],
+        [$('.faq-item:nth-child(4) .faq-a', faqSec), "No. It works month-to-month — you stay for as long as it makes sense for you. The intention is results, not dependency."],
+        [$('.faq-item:nth-child(5) summary', faqSec), 'Do you work with small brands or only larger stores?'],
+        [$('.faq-item:nth-child(5) .faq-a', faqSec), "I work with brands that want to do things right — regardless of current size. Minimum turnover is not a criterion; the seriousness and potential of the project are."],
+        [$('.faq-item:nth-child(6) summary', faqSec), 'How does the process begin?'],
+        [$('.faq-item:nth-child(6) .faq-a', faqSec), 'Just send a message by email. The process starts with a written record, a formal proposal and documented execution.'],
+      ] : []),
+
+      ...(contSec ? [
+        [$('.s-label', contSec), '07 — Contact'],
+        [$('.s-title', contSec), "Let's transform<br />your store.", true],
+        [$('.s-lead', contSec), 'Available for new projects, transformation of existing stores and ongoing monthly management. Response usually within 24 hours.'],
+        [$('.contact-item:nth-child(3) .contact-label', contSec), 'Live store'],
+        [$('.contact-info h3', contSec), 'Project Types Accepted'],
+        [$('.contact-info > p', contSec), 'I work with brands that want to elevate their store to a truly premium level — from complete transformation to strategic monthly management.'],
+        [$('.contact-tag:nth-child(5)', contSec), 'Conversion Optimisation'],
+        [$('.contact-tag:nth-child(6)', contSec), 'Monthly Management'],
+        [$('.contact-tag:nth-child(7)', contSec), 'Store Audit'],
+        [$('.contact-availability', contSec), null, false, 'availability'],
+      ] : []),
+
+      [$('.closing-eyebrow'), 'Final'],
+      [$('.closing-h'), '"A pretty store gets attention.<br />A <em>strategic</em> store sells."', true],
+      [$('.closing-sub'), 'Shopify Strategy · Conversion · Premium Restructuring'],
+      [$('.closing-actions .btn-gold'), 'Start a Project'],
+      [$('.closing-actions .btn-ghost'), 'View Live Store'],
+
+      [$('footer p'), '© 2025 Miguel Santos · Professional Portfolio'],
+    ];
+  }
+
+  let originals = null;
+
+  function saveOriginals(table) {
+    originals = table.map(([el, , isHTML, type]) => {
+      if (!el || type === 'title') return [null, null, null, type];
+      if (type === 'availability') {
+        return [el, el.innerHTML, true, type];
+      }
+      return [el, isHTML ? el.innerHTML : el.textContent, isHTML, type];
+    });
+  }
+
+  function applyLang(lang) {
+    const table = buildTable();
+    if (!originals) saveOriginals(table);
+
+    const isEN = lang === 'en';
+
+    table.forEach(([el, enVal, isHTML, type], i) => {
+      if (type === 'title') {
+        if (isEN) document.title = enVal;
+        else document.title = originals[i][1] || document.title;
+        return;
+      }
+      if (type === 'availability') {
+        const pulse = el.querySelector('.pulse');
+        if (isEN) {
+          el.innerHTML = '';
+          if (pulse) el.appendChild(pulse.cloneNode(true));
+          else {
+            const sp = document.createElement('span');
+            sp.className = 'pulse';
+            el.appendChild(sp);
+          }
+          el.appendChild(document.createTextNode(' Available for new projects'));
+        } else {
+          el.innerHTML = originals[i][1];
+        }
+        return;
+      }
+      if (!el || enVal == null) return;
+      const val = isEN ? enVal : originals[i][1];
+      if (val == null) return;
+      if (isHTML) el.innerHTML = val;
+      else el.textContent = val;
+    });
+
+    document.documentElement.lang = isEN ? 'en' : 'pt-PT';
+
+    const btn = document.getElementById('lang-toggle');
+    if (btn) {
+      btn.textContent = isEN ? 'PT' : 'EN';
+      btn.classList.toggle('active', isEN);
+    }
+
+    localStorage.setItem('cs_lang', lang);
+  }
+
+  window.toggleLang = function () {
+    const cur = localStorage.getItem('cs_lang') || 'pt';
+    applyLang(cur === 'pt' ? 'en' : 'pt');
+  };
+
+  document.addEventListener('DOMContentLoaded', function () {
+    const saved = localStorage.getItem('cs_lang');
+    if (saved === 'en') applyLang('en');
+  });
+})();
+</script>
+
+</body>
+</html>
