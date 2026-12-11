@@ -240,7 +240,11 @@ nav {
 .price-note { font-size: 0.8rem; font-weight: 500; color: #6b5215; background: #faf1dc; padding: 11px 14px; border-radius: 2px; margin: auto 0 18px; }
 .price-note + .price-cta { margin-top: 0; background: var(--gold-lt); border-color: var(--gold-lt); border-width: 0; color: #111; }
 .price-note + .price-cta:hover { background: #e0b85a; }
-.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 24px; }
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 16px; }
+.plans--2 { grid-template-columns: 1fr 1fr; }
+.plans-h { font-size: 1rem; font-weight: 600; margin-top: 32px; }
+.plans-h small { font-size: 0.82rem; font-weight: 400; color: var(--text-3); margin-left: 6px; }
+.plan.plan--gold { border-color: var(--gold); }
 .plan { background: #fff; border: 1px solid var(--border); border-radius: 4px; padding: 30px 28px; font-size: 0.86rem; color: var(--text-2); }
 .plan-price { font-family: var(--serif); font-weight: 700; font-size: 1.7rem; color: var(--text); line-height: 1.2; margin-bottom: 10px; white-space: nowrap; }
 .plan-price small { font-family: var(--sans); font-weight: 400; font-size: 0.8rem; color: var(--text-2); margin-left: 3px; }
@@ -289,7 +293,7 @@ footer p, .footer-links a { font-size: 0.74rem; color: rgba(255,255,255,0.6); }
 
 /* ---------- tablet e telemóvel ---------- */
 @media (max-width: 960px) {
-  .hero-layout, .mocks, .desk, .pricing-grid, .plans, .how-grid {grid-template-columns: minmax(0, 1fr); }
+  .hero-layout, .mocks, .desk, .pricing-grid, .plans, .plans--2, .how-grid {grid-template-columns: minmax(0, 1fr); }
   .skills-layout { grid-template-columns: 1fr; gap: 44px; }
   .contact-layout { grid-template-columns: 1fr; gap: 40px; }
   .facts { grid-template-columns: 1fr 1fr; }
