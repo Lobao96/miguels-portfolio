@@ -245,6 +245,12 @@ nav {
 .plans-h { font-size: 1rem; font-weight: 600; margin-top: 32px; }
 .plans-h small { font-size: 0.82rem; font-weight: 400; color: var(--text-3); margin-left: 6px; }
 .plan.plan--gold { border-color: var(--gold); }
+.plan .plans-h { margin: 0 0 14px; }
+.price-kind { font-size: 0.66rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+.price-time { font-size: 0.8rem; font-weight: 500; color: var(--text); margin-top: 16px; }
+.price-facts { list-style: none; margin-top: 28px; display: flex; flex-direction: column; gap: 8px; }
+.price-facts li { font-size: 0.84rem; color: var(--text-2); line-height: 1.6; }
+.price-facts strong { color: var(--text); font-weight: 600; }
 .plan { background: #fff; border: 1px solid var(--border); border-radius: 4px; padding: 30px 28px; font-size: 0.86rem; color: var(--text-2); }
 .plan-price { font-family: var(--serif); font-weight: 700; font-size: 1.7rem; color: var(--text); line-height: 1.2; margin-bottom: 10px; white-space: nowrap; }
 .plan-price small { font-family: var(--sans); font-weight: 400; font-size: 0.8rem; color: var(--text-2); margin-left: 3px; }
