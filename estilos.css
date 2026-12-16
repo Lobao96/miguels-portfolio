@@ -298,6 +298,35 @@ footer p, .footer-links a { font-size: 0.74rem; color: rgba(255,255,255,0.6); }
 .footer-links a { text-decoration: none; }
 .footer-links a:hover { color: var(--gold-lt); }
 
+/* ---------- trabalhos: cliente / o que fiz ---------- */
+.projetos-sub { font-size: 0.92rem; color: var(--text-2); margin-top: 16px; }
+.case { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 8px; }
+.case-client, .case-did { padding: 28px 30px; border-radius: 4px; font-size: 0.9rem; line-height: 1.7; }
+.case-client { background: var(--bg-2); border: 1px dashed rgba(0,0,0,0.18); color: var(--text-2); }
+.case-did { background: #fff; border: 1.5px solid var(--gold); color: var(--text); }
+.case-tag { display: block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+.case-client .case-tag { color: var(--text-3); }
+.case-desc { font-family: var(--serif); font-size: 1.1rem; color: var(--text); margin-bottom: 10px; }
+.case ul { list-style: none; display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.case-client li::before { content: "·"; margin-right: 8px; color: var(--text-3); }
+.case-did li { padding-left: 22px; position: relative; }
+.case-did li::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+.case-client a { color: var(--text); text-underline-offset: 3px; }
+
+/* ---------- tabela de preços ---------- */
+.ptable { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--border); font-size: 0.88rem; }
+.ptable th { text-align: left; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-3); padding: 16px 20px; border-bottom: 1px solid var(--border); }
+.ptable td { padding: 22px 20px; border-bottom: 1px solid var(--border-lt); vertical-align: top; color: var(--text-2); line-height: 1.6; }
+.ptable td:first-child { width: 46%; }
+.ptable td strong { display: block; font-family: var(--serif); font-size: 1.1rem; color: var(--text); margin-bottom: 4px; }
+.ptable td b { font-family: var(--serif); font-size: 1.35rem; color: var(--text); white-space: nowrap; }
+.ptable td small { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--text-3); }
+.ptable tr.pt-ord td { background: #fefaf2; }
+.ptable tr.pt-ord td:last-child span:last-child { color: #6b5215; font-weight: 500; }
+.pt-l { display: none; }
+.pt-note { font-size: 0.86rem; color: var(--text-2); margin-top: 16px; }
+.pt-cta { margin-top: 32px; }
+
 /* ---------- tablet e telemóvel ---------- */
 @media (max-width: 960px) {
   .hero-layout, .mocks, .desk, .pricing-grid, .plans, .plans--2, .how-grid {grid-template-columns: minmax(0, 1fr); }
@@ -313,6 +342,18 @@ footer p, .footer-links a { font-size: 0.74rem; color: rgba(255,255,255,0.6); }
   .step-card:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
 }
 @media (max-width: 768px) {
+  .case { grid-template-columns: 1fr; }
+  .case-client, .case-did { padding: 22px 20px; }
+  .ptable thead { display: none; }
+  .ptable, .ptable tbody, .ptable tr, .ptable td { display: block; width: 100%; }
+  .ptable tr { border-bottom: 1px solid var(--border); padding: 18px 18px 8px; }
+  .ptable td, .ptable td:first-child { width: auto; padding: 0 0 10px; border: 0; background: none; }
+  .ptable tr.pt-ord { background: #fefaf2; }
+  .ptable tr.pt-ord td { background: none; }
+  .ptable td:not(:first-child) { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .ptable td small { display: inline; }
+  .pt-l { display: inline; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--text-3); margin-right: auto; }
+  .pt-cta { display: block; text-align: center; }
   nav { padding: 0 22px; }
   .nav-links { gap: 14px; }
   .nav-links a:not(.nav-cta) { display: none; }
