@@ -135,6 +135,7 @@ const EN = {
   "sv.3b": "Basket, with delivery or pickup",
   "sv.3c": "Payment by MB Way",
   "sv.3d": "Panel where the shop receives and manages orders",
+  "sv.3m": "Must include the menu or catalogue extra. Minimum with orders: €900.",
   "sv.req": "Requires the System plan (€39.90/month).",
   "sv.4t": "Stock, till and expenses",
   "sv.4p": "Total time: up to 4 weeks",
